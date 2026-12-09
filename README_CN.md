@@ -1,6 +1,5 @@
 # FMA-ViT: 裂缝流形注意力视觉Transformer用于裂缝分割
 
-**"Fracture Manifold Attention Vision Transformer for Automated Crack Segmentation"** 的官方实现，发表于 *Nature Communications*。
 
 <p align="center">
   <img src="figures/fig1_paradigm_evolution.png" width="90%" alt="裂缝检测范式演进"/>
