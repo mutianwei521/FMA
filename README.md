@@ -1,6 +1,7 @@
-# FMA-ViT: Fracture Manifold Attention Vision Transformer for Crack Segmentation
+# FMA-ViT: Fracture Manifold Attention Embeds Physics Priors into Linear-time Vision Transformers for Crack Segmentation
 
-Official implementation of **"Fracture Manifold Attention Vision Transformer for Automated Crack Segmentation"**, published in *Nature Communications*.
+(the dataset could be found in: https://drive.google.com/drive/folders/1NadKDt2BTYOtvr2Scf6fN6w0cKmnkj0P?usp=drive_link
+and it should be put into the root folder)
 
 <p align="center">
   <img src="figures/fig1_paradigm_evolution.png" width="90%" alt="Evolution of crack detection paradigms"/>
