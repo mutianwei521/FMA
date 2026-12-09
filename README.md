@@ -1,7 +1,6 @@
 # FMA-ViT: Fracture Manifold Attention Embeds Physics Priors into Linear-time Vision Transformers for Crack Segmentation
 
-(the dataset could be found in: https://drive.google.com/drive/folders/1NadKDt2BTYOtvr2Scf6fN6w0cKmnkj0P?usp=drive_link
-and it should be put into the root folder)
+(The dataset could be found in: https://drive.google.com/drive/folders/1NadKDt2BTYOtvr2Scf6fN6w0cKmnkj0P?usp=drive_link and it should be put into the root folder)
 
 <p align="center">
   <img src="figures/fig1_paradigm_evolution.png" width="90%" alt="Evolution of crack detection paradigms"/>
