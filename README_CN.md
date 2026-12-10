@@ -1,6 +1,6 @@
 # FMA-ViT: 裂缝流形注意力视觉Transformer用于裂缝分割
 
-（数据集可在以下地址找到：https://drive.google.com/drive/folders/1NadKDt2BTYOtvr2Scf6fN6w0cKmnkj0P?usp=drive_link，应将其放入根文件夹中）
+（数据集可在以下地址找到：https://drive.google.com/drive/folders/1NadKDt2BTYOtvr2Scf6fN6w0cKmnkj0P?usp=drive_link ，应将其放入根文件夹中）
 
 <p align="center">
   <img src="figures/fig1_paradigm_evolution.png" width="90%" alt="裂缝检测范式演进"/>
