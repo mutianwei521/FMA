@@ -412,13 +412,13 @@ The `dataset/` directory contains all benchmark datasets used in the paper:
 | Dataset | Images | Source |
 |---------|--------|--------|
 | CFD | 118 | Shi et al. (2016) |
-| CRACK500 | 3,368 | Zhang et al. (2016) |
+| CRACK500 | 3,191 | Zhang et al. (2016) |
 | cracktree200 | 206 | Zou et al. (2012) |
-| crack | 520 | - |
-| DeepCrack | 537 | Liu et al. (2019) |
-| Eugen | 95 | Benz & Rodehorst (2022) |
-| Rissbilder | 2,506 | Benz & Rodehorst (2022) |
-| Volker | 430 | Benz & Rodehorst (2022) |
+| crack | 22 | Bianchi et al. (2022) |
+| DeepCrack | 528 | Liu et al. (2019) |
+| Eugen | 55 | Benz & Rodehorst (2022) |
+| Rissbilder | 3,744 | Benz & Rodehorst (2022) |
+| Volker | 964 | Benz & Rodehorst (2022) |
 
 ### Cross-Domain Datasets
 
