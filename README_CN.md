@@ -1,5 +1,6 @@
 # FMA-ViT: 裂缝流形注意力视觉Transformer用于裂缝分割
 
+（数据集可在以下地址找到：https://drive.google.com/drive/folders/1NadKDt2BTYOtvr2Scf6fN6w0cKmnkj0P?usp=drive_link，应将其放入根文件夹中）
 
 <p align="center">
   <img src="figures/fig1_paradigm_evolution.png" width="90%" alt="裂缝检测范式演进"/>
@@ -412,13 +413,13 @@ FMA-ViT（D=192、L=6、H=4、K=4）由三个组件构成：
 | 数据集 | 图像数 | 来源 |
 |--------|--------|------|
 | CFD | 118 | Shi et al. (2016) |
-| CRACK500 | 3,368 | Zhang et al. (2016) |
+| CRACK500 | 3,191 | Zhang et al. (2016) |
 | cracktree200 | 206 | Zou et al. (2012) |
-| crack | 520 | - |
-| DeepCrack | 537 | Liu et al. (2019) |
-| Eugen | 95 | Benz & Rodehorst (2022) |
-| Rissbilder | 2,506 | Benz & Rodehorst (2022) |
-| Volker | 430 | Benz & Rodehorst (2022) |
+| crack | 22 | Bianchi et al. (2022) |
+| DeepCrack | 528 | Liu et al. (2019) |
+| Eugen | 55 | Benz & Rodehorst (2022) |
+| Rissbilder | 3,744 | Benz & Rodehorst (2022) |
+| Volker | 964 | Benz & Rodehorst (2022) |
 
 ### 跨域数据集
 
